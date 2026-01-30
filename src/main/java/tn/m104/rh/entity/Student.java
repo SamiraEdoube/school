@@ -21,4 +21,4 @@ public class Student {
     String address;
     Double percentage;
 
-}
+}//modification 1
